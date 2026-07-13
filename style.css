@@ -15,7 +15,7 @@ img{max-width:100%;display:block}
 /* Header */
 .site-header{position:sticky;top:0;z-index:50;background:rgba(14,17,22,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{font-weight:800;font-size:1.15rem}
+.brand{font-weight:800;font-size:1.15rem;white-space:nowrap}
 .nav{display:flex;align-items:center;gap:26px}
 .nav a{color:var(--muted);font-weight:500;font-size:.95rem;transition:color .2s}
 .nav a:hover{color:var(--text)}
@@ -23,7 +23,16 @@ img{max-width:100%;display:block}
 .nav-see:hover{border-color:var(--accent)}
 .nav-cta{background:var(--accent);color:#fff!important;padding:9px 16px;border-radius:10px}
 .nav-cta:hover{opacity:.9}
-@media(max-width:640px){.nav a:not(.nav-cta):not(.nav-see){display:none}}
+/* Tablet: drop plain text links, keep the two buttons */
+@media(max-width:820px){.nav a:not(.nav-cta):not(.nav-see){display:none}}
+/* Phone: brand + single Apply Now button, no crowding/clipping */
+@media(max-width:560px){
+  .header-inner{height:58px}
+  .brand{font-size:1rem}
+  .nav{gap:0}
+  .nav a:not(.nav-cta){display:none}
+  .nav-cta{padding:9px 18px;font-size:.95rem}
+}
 /* offset anchors under sticky header */
 .anchor{position:relative;top:-64px;display:block;visibility:hidden}
 section[id]{scroll-margin-top:74px}
