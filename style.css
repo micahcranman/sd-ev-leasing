@@ -71,6 +71,7 @@ section[id]{scroll-margin-top:74px}
 @media(max-width:860px){.vehicle{grid-template-columns:1fr;gap:22px}.vehicle:nth-child(even) .vehicle-gallery{order:0}}
 .v-main{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;background:var(--surface-2)}
 .v-thumbs{display:grid;grid-template-columns:repeat(8,1fr);gap:7px;margin-top:9px}
+.v-thumbs.cols-5{grid-template-columns:repeat(5,1fr)}
 .v-thumbs img{aspect-ratio:1;object-fit:cover;border-radius:7px;cursor:pointer;opacity:.62;transition:opacity .2s,outline .2s;outline:2px solid transparent}
 .v-thumbs img:hover{opacity:1}
 .v-thumbs img.active{opacity:1;outline:2px solid var(--accent)}
