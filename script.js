@@ -14,9 +14,7 @@ document.querySelectorAll('.vehicle-gallery').forEach(g => {
 // Map a vehicle key -> the checkbox value in the apply form
 const VEHICLE_LABELS = {
   'mache':   '2023 Ford Mustang Mach-E',
-  'i4':      '2024 BMW i4',
-  'tesla-a': '2023 Tesla Model 3 (Unit A)',
-  'tesla-b': '2023 Tesla Model 3 (Unit B)'
+  'i4':      '2024 BMW i4'
 };
 
 // "Apply Now" on a vehicle card preselects that vehicle in the application
